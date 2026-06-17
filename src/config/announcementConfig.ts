@@ -5,7 +5,8 @@ export const announcementConfig: AnnouncementConfig = {
 	title: "公告",
 
 	// 公告内容
-	content: "欢迎来到我的博客！这是一则示例公告。",
+	content: "欢迎来到我的博客！
+		    目前网站还在建设当中，这个赞赏码不是我的！！！",
 
 	// 是否允许用户关闭公告
 	closable: true,
